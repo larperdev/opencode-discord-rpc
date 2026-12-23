@@ -2,6 +2,8 @@
 
 Discord Rich Presence plugin for **OpenCode V2** — show your AI-assisted coding activity in Discord.
 
+![Discord Rich Presence preview](assets/discord-rich-presence.png)
+
 This is a V2 port of [phoenixak/opencode-discord-rpc](https://github.com/phoenixak/opencode-discord-rpc). The upstream package targets the V1 plugin API and fails to load on OpenCode V2 (`Plugin must export a default definition with an id and an effect or setup function`), so this port uses `Plugin.define` and the V2 event/hook APIs.
 
 ## Features
